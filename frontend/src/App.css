@@ -172,6 +172,7 @@
 .navbar {
   height: 76px;
   background-color: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-color);
   padding: 0 2rem;
@@ -298,13 +299,13 @@
 /* Glassmorphism Cards */
 .glass-card {
   background: var(--bg-card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-glass);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   padding: 1.75rem;
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+  transition: transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
 }
 
 .glass-card:hover {
@@ -454,8 +455,8 @@
   font-weight: 700;
   margin-bottom: 0.5rem;
   background: linear-gradient(90deg, #ffffff 0%, #cbd5e1 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
 }
 
 .welcome-text p {
@@ -670,7 +671,7 @@
 
 .error-result-state p {
   color: var(--text-secondary);
-  max-content: 350px;
+  max-width: 350px;
   font-size: 0.85rem;
   line-height: 1.5;
 }
