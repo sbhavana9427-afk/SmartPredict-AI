@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --font-primary: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+
+  /* Color Palette */
+  --primary: #0f172a;        /* Deep Blue / Slate 900 */
+  --primary-light: #1e293b;  /* Slate 800 */
+  --primary-accent: #1e3a8a; /* Deep Blue Accent */
+  
+  --secondary: #7c3aed;      /* Purple Accent */
+  --secondary-light: #c084fc; /* Purple Light */
+  --secondary-bg: rgba(124, 58, 237, 0.06);
+
+  --cyan-accent: #0891b2;    /* Cyan Highlight */
+  --cyan-light: #06b6d4;
+  --cyan-bg: rgba(6, 182, 212, 0.06);
+
+  --bg-main: #f8fafc;        /* White/light-gray background */
+  --bg-sidebar: #0f172a;     /* Deep navy for sidebar */
+  --bg-card: rgba(255, 255, 255, 0.85); /* Glassmorphism background */
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  
+  --text-primary: #0f172a;   /* Slate 900 */
+  --text-secondary: #475569; /* Slate 600 */
+  --text-muted: #94a3b8;     /* Slate 400 */
+  --text-light: #f8fafc;
+  
+  --border-color: rgba(226, 232, 240, 0.8);
+  --border-glass: rgba(255, 255, 255, 0.4);
+  
+  --success: #10b981;        /* Emerald 500 */
+  --success-bg: rgba(16, 185, 129, 0.08);
+  --warning: #f59e0b;        /* Amber 500 */
+  --warning-bg: rgba(245, 158, 11, 0.08);
+  --danger: #ef4444;         /* Red 500 */
+  --danger-bg: rgba(239, 68, 68, 0.08);
+  
+  --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 20px -2px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 10px 30px -3px rgba(15, 23, 42, 0.06), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--bg-main);
+  color: var(--text-secondary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: var(--radius-sm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
